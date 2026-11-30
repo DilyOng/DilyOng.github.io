@@ -1,5 +1,5 @@
 # Generated daily by bin/update_citations.py -- do not edit by hand.
-last_updated: '2026-11-29'
+last_updated: '2026-11-30'
 papers:
   '2603.05472':
     title: 'The Bayesian view of DESI DR2 with unimpeded: Evidence and tension in a combined analysis with CMB and supernovae across cosmological models'
@@ -12,8 +12,8 @@ papers:
         unique: 36
         url: https://inspirehep.net/literature?q=refersto%3Arecid%3A3127005
       ads:
-        raw: 38
-        unique: 37
+        raw: 40
+        unique: 38
         url: https://scixplorer.org/search?q=citations(arXiv%3A2603.05472)
       openalex:
         raw: 40
@@ -44,16 +44,16 @@ papers:
   '2511.10631':
     title: A Bayesian Perspective on Evidence for Evolving Dark Energy
     count: 43
-    source: openalex
-    url: https://openalex.org/works?filter=cites:W4416455520
+    source: ads
+    url: https://scixplorer.org/search?q=citations(arXiv%3A2511.10631)
     sources:
       inspirehep:
         raw: 37
         unique: 37
         url: https://inspirehep.net/literature?q=refersto%3Arecid%3A3082889
       ads:
-        raw: 43
-        unique: 42
+        raw: 44
+        unique: 43
         url: https://scixplorer.org/search?q=citations(arXiv%3A2511.10631)
       openalex:
         raw: 43
