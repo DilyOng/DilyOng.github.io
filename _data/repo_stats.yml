@@ -4,7 +4,7 @@ DilyOng/cosmulator:
   stars: 3
   forks: 0
 DilyOng/cosmocompare:
-  description: Bayesian model comparison by importance sampling of existing nested-sampling chains
+  description: Bayesian model comparison and prior-sensitivity diagnostics for cosmology. Developed under a UKRI-funded high performance computing (DiRAC) project.
   language: Python
   stars: 0
   forks: 0
