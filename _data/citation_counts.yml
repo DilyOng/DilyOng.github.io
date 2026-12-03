@@ -1,9 +1,9 @@
 # Generated daily by bin/update_citations.py -- do not edit by hand.
-last_updated: '2026-11-30'
+last_updated: '2026-12-03'
 papers:
   '2603.05472':
     title: 'The Bayesian view of DESI DR2 with unimpeded: Evidence and tension in a combined analysis with CMB and supernovae across cosmological models'
-    count: 40
+    count: 41
     source: openalex
     url: https://openalex.org/works?filter=cites:W7134048644
     sources:
@@ -12,12 +12,12 @@ papers:
         unique: 36
         url: https://inspirehep.net/literature?q=refersto%3Arecid%3A3127005
       ads:
-        raw: 40
+        raw: 39
         unique: 38
         url: https://scixplorer.org/search?q=citations(arXiv%3A2603.05472)
       openalex:
-        raw: 40
-        unique: 40
+        raw: 41
+        unique: 41
         url: https://openalex.org/works?filter=cites:W7134048644
       semanticscholar:
         raw: 20
