@@ -3,21 +3,21 @@ last_updated: '2026-12-07'
 papers:
   '2603.05472':
     title: 'The Bayesian view of DESI DR2 with unimpeded: Evidence and tension in a combined analysis with CMB and supernovae across cosmological models'
-    count: 42
+    count: 43
     source: openalex
     url: https://openalex.org/works?filter=cites:W7134048644
     sources:
       inspirehep:
-        raw: 36
-        unique: 36
+        raw: 37
+        unique: 37
         url: https://inspirehep.net/literature?q=refersto%3Arecid%3A3127005
       ads:
         raw: 39
         unique: 38
         url: https://scixplorer.org/search?q=citations(arXiv%3A2603.05472)
       openalex:
-        raw: 42
-        unique: 42
+        raw: 43
+        unique: 43
         url: https://openalex.org/works?filter=cites:W7134048644
       semanticscholar:
         raw: 20
