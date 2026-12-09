@@ -1,5 +1,5 @@
 # Generated daily by bin/update_citations.py -- do not edit by hand.
-last_updated: '2026-12-08'
+last_updated: '2026-12-09'
 papers:
   '2603.05472':
     title: 'The Bayesian view of DESI DR2 with unimpeded: Evidence and tension in a combined analysis with CMB and supernovae across cosmological models'
@@ -20,8 +20,8 @@ papers:
         unique: 43
         url: https://openalex.org/works?filter=cites:W7134048644
       semanticscholar:
-        raw: 20
-        unique: 20
+        raw: 22
+        unique: 22
         url: https://www.semanticscholar.org/paper/194dba45f0b6a4fa9875c0aec81a6f54b5337f28#citing-papers
   '2512.10924':
     title: Signatures of star formation inside galactic outflows
