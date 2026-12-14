@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "Publications",
-          description: "Total first-author citations: 115",
+          description: "Total first-author citations: 117",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
