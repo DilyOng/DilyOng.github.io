@@ -1,5 +1,5 @@
 # Generated daily by bin/update_citations.py -- do not edit by hand.
-last_updated: '2026-12-15'
+last_updated: '2026-12-16'
 papers:
   '2603.05472':
     title: 'The Bayesian view of DESI DR2 with unimpeded: Evidence and tension in a combined analysis with CMB and supernovae across cosmological models'
@@ -8,8 +8,8 @@ papers:
     url: https://openalex.org/works?filter=cites:W7134048644
     sources:
       inspirehep:
-        raw: 40
-        unique: 40
+        raw: 41
+        unique: 41
         url: https://inspirehep.net/literature?q=refersto%3Arecid%3A3127005
       ads:
         raw: 40
@@ -65,13 +65,13 @@ papers:
         url: https://www.semanticscholar.org/paper/84cda83831e06f2986365894abe6fce8d5e14c96#citing-papers
   '2511.04661':
     title: 'unimpeded: A Public Grid of Nested Sampling Chains for Cosmological Model Comparison and Tension Analysis'
-    count: 13
+    count: 14
     source: inspirehep
     url: https://inspirehep.net/literature?q=refersto%3Arecid%3A3080626
     sources:
       inspirehep:
-        raw: 13
-        unique: 13
+        raw: 14
+        unique: 14
         url: https://inspirehep.net/literature?q=refersto%3Arecid%3A3080626
       ads:
         raw: 13
