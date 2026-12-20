@@ -1,9 +1,9 @@
 # Generated daily by bin/update_citations.py -- do not edit by hand.
-last_updated: '2026-12-18'
+last_updated: '2026-12-20'
 papers:
   '2603.05472':
     title: 'The Bayesian view of DESI DR2 with unimpeded: Evidence and tension in a combined analysis with CMB and supernovae across cosmological models'
-    count: 47
+    count: 63
     source: openalex
     url: https://openalex.org/works?filter=cites:W7134048644
     sources:
@@ -16,8 +16,8 @@ papers:
         unique: 39
         url: https://scixplorer.org/search?q=citations(arXiv%3A2603.05472)
       openalex:
-        raw: 47
-        unique: 47
+        raw: 63
+        unique: 63
         url: https://openalex.org/works?filter=cites:W7134048644
       semanticscholar:
         raw: 23
@@ -43,7 +43,7 @@ papers:
         url: https://www.semanticscholar.org/paper/0cb9127011b7262ffa6a1006315c4506eba17773#citing-papers
   '2511.10631':
     title: A Bayesian Perspective on Evidence for Evolving Dark Energy
-    count: 45
+    count: 59
     source: openalex
     url: https://openalex.org/works?filter=cites:W4416455520
     sources:
@@ -56,8 +56,8 @@ papers:
         unique: 44
         url: https://scixplorer.org/search?q=citations(arXiv%3A2511.10631)
       openalex:
-        raw: 45
-        unique: 45
+        raw: 59
+        unique: 59
         url: https://openalex.org/works?filter=cites:W4416455520
       semanticscholar:
         raw: 26
@@ -65,9 +65,9 @@ papers:
         url: https://www.semanticscholar.org/paper/84cda83831e06f2986365894abe6fce8d5e14c96#citing-papers
   '2511.04661':
     title: 'unimpeded: A Public Grid of Nested Sampling Chains for Cosmological Model Comparison and Tension Analysis'
-    count: 14
-    source: inspirehep
-    url: https://inspirehep.net/literature?q=refersto%3Arecid%3A3080626
+    count: 15
+    source: openalex
+    url: https://openalex.org/works?filter=cites:W7204954478
     sources:
       inspirehep:
         raw: 14
@@ -78,8 +78,8 @@ papers:
         unique: 13
         url: https://scixplorer.org/search?q=citations(arXiv%3A2511.04661)
       openalex:
-        raw: 14
-        unique: 14
+        raw: 15
+        unique: 15
         url: https://openalex.org/works?filter=cites:W7204954478
       semanticscholar:
         raw: 13
